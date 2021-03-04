@@ -9,7 +9,7 @@ Since this database contains potentially sensitive information about aircraft, a
 
 GET http://api.maintrack.com/defects?emplid={emplid}
 
-**Parameter:**
+**Parameters:**
 
 emplid – the id representing the employee currently logged in. Employees can only see or edit / delete the records they have created in the first place.
 

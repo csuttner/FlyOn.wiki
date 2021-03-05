@@ -1,6 +1,6 @@
 The MainTrack iOS application has two main roles and associated permissions:
 - **Technician:** can CREATE, READ, and UPDATE defect records associated with their Employee ID
-- **Analyst:** can READ and DELETE all defect records
+- **Analyst:** can READ, DELETE, and RESOLVE (UPDATE) all defect records
 
 Both roles incorporate the same main three views:
 - A login view to either log in or sign up to the app

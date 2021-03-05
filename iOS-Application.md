@@ -11,6 +11,4 @@ Both roles incorporate the same main three views:
 
 ## Screens
 
-## Data Schema
-
 ## Summary

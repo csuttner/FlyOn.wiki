@@ -7,7 +7,7 @@ Since this database contains potentially sensitive information about aircraft, a
 ## getDefects(for employeeId: String)
 **API call:**
 
-GET http://api.maintrack.com/defects?emplid={emplid}
+> GET http://api.maintrack.com/defects?emplid={emplid}
 
 **Parameters:**
 

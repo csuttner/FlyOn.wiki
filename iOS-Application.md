@@ -7,10 +7,10 @@ Both roles incorporate the same main three views:
 - A defect table view to review defects en-masse
 - A detail view to perform role-specific operations on an individual record
 
-# Screenflow
+## Screenflow
 
-# Screens
+## Screens
 
-# Data Schema
+## Data Schema
 
-# Summary
+## Summary

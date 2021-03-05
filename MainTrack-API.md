@@ -1,7 +1,7 @@
-# MainTrack API	
+The MainTrack API is designed to handle all interactions the mobile application and the web server for all user roles.
 
-The MainTrack API is designed to handle all interactions between users and the application database. For the limited scope of this prototype version, this simply allows users to perform CRUD operations for defect records associated with their own employee ID only.
-Security Controls
+## Security Controls
+
 Since this database contains potentially sensitive information about aircraft, all API calls require security credentials. API keys used by the application are provisioned on user signup.
 
 ## getDefects(for employeeId: String)
@@ -29,7 +29,7 @@ http://api.maintrack.com/defects?emplid=1
 		"ata4": "5011",				// specific id of aircraft component effected
 		"emplid": "0000001",			// id of employee who submitted this defect
 		"defect_date": "2021-02-02",		// date this defect was submitted
-		"resolved_date": "",			// date this defect was resolved
+		"resolved": true,			// boolean to indicate defect resolved or not
 		"description": "intake valve…"		// user description of defect
 	},
 	{
@@ -40,14 +40,14 @@ http://api.maintrack.com/defects?emplid=1
 		"ata4": "2034",
 		"emplid": "0000002",
 		"defect_date": "2021-02-02",
-		"resolved_date": "2021-03-01",
+		"resolved": false,
 		"description": "lavatory 4 soap dispenser broken"
 	}
 ]
 ```
 
 
-## postDefect(_ defect: Defect)
+## post(_ defect: Defect)
 
 **API call:**
 
@@ -71,11 +71,12 @@ api.example.com/path/to/resource
 	"ata4": "1012",
 	"emplid": "0000003",
 	"defect_date": "2021-02-18",
+	"resolved": false,
 	"description": "altitude gauge broken"
 }
 ```
 
-**API response:** (note that the defect id and blank resolved date are added to response)
+**API response:** (note the defect id added to response)
 
 ```
 {
@@ -86,12 +87,12 @@ api.example.com/path/to/resource
 	"ata4": "1012",
 	"emplid": "0000003",
 	"defect_date": "2021-02-18",
-	"resolved_date": "",
+	"resolved": false,
 	"description": "altitude gauge broken"
 }
 ```
 
-## putDefect(_ defect: Defect)
+## put(_ defect: Defect)
 
 **API call:**
 
@@ -116,7 +117,7 @@ api.example.com/path/to/resource?id= 000000000
 	"ata4": "1012",
 	"emplid": "0000003",
 	"defect_date": "2021-02-18",
-	"resolved_date": "",
+	"resolved": false,
 	"description": "altitude and airspeed gauges broken"
 }
 ```
@@ -132,11 +133,11 @@ api.example.com/path/to/resource?id= 000000000
 	"ata4": "1012",
 	"emplid": "0000003",
 	"defect_date": "2021-02-18",
-	"resolved_date": "",
+	"resolved": false,
 	"description": "altitude and airspeed gauges broken"
 }
 ```
-## deleteDefect(_ defect: Defect)
+## delete(_ defect: Defect)
 
 **API call:**
 
@@ -161,7 +162,7 @@ api.example.com/path/to/resource?id= 000000000
 	"ata4": "1012",
 	"emplid": "0000003",
 	"defect_date": "2021-02-18",
-	"resolved_date": "",
+	"resolved": true,
 	"description": "altitude and airspeed gauges broken"
 }
 ```

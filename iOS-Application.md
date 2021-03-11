@@ -9,6 +9,8 @@ Both roles incorporate the same main three views:
 
 ## Screenflow
 
+<img src="https://github.com/csuttner/maintrack/blob/main/Documentation/screenflow.PNG">
+
 ## Screens
 
 ### Signup Routine

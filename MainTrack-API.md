@@ -33,7 +33,7 @@ http://api.maintrack.com/defects?emplid=0000001
 		"emplid": "0000001",		
 		"defect_date": "2021-02-02",	
 		"resolved": true,		
-		"description": "intake valve…"
+		"defect_description": "intake valve…"
 	},
 	...
 ]
@@ -61,7 +61,7 @@ http://api.maintrack.com/defects
 	"emplid": "0000003",
 	"defect_date": "2021-02-18",
 	"resolved": false,
-	"description": "altitude gauge broken"
+	"defect_description": "altitude gauge broken"
 }
 ```
 
@@ -77,7 +77,7 @@ http://api.maintrack.com/defects
 	"emplid": "0000003",
 	"defect_date": "2021-02-18",
 	"resolved": false,
-	"description": "altitude gauge broken"
+	"defect_description": "altitude gauge broken"
 }
 ```
 
@@ -107,7 +107,7 @@ http://api.maintrack.com/defects?id=000000002
 	"emplid": "0000003",
 	"defect_date": "2021-02-18",
 	"resolved": false,
-	"description": "altitude and airspeed gauges broken"
+	"defect_description": "altitude and airspeed gauges broken"
 }
 ```
 
@@ -123,7 +123,7 @@ http://api.maintrack.com/defects?id=000000002
 	"emplid": "0000003",
 	"defect_date": "2021-02-18",
 	"resolved": false,
-	"description": "altitude and airspeed gauges broken"
+	"defect_description": "altitude and airspeed gauges broken"
 }
 ```
 
@@ -152,7 +152,7 @@ http://api.maintrack.com/defects
 		"emplid": "0000001",			// id of employee who submitted this defect
 		"defect_date": "2021-02-02",		// date this defect was submitted
 		"resolved": true,			// boolean to indicate defect resolved or not
-		"description": "intake valve…"		// user description of defect
+		"defect_description": "intake valve…"		// user description of defect
 	},
 	{
 		"id": "000000001",
@@ -163,7 +163,7 @@ http://api.maintrack.com/defects
 		"emplid": "0000002",
 		"defect_date": "2021-02-02",
 		"resolved": false,
-		"description": "lavatory 4 soap dispenser broken"
+		"defect_description": "lavatory 4 soap dispenser broken"
 	}
 ]
 ```
@@ -194,7 +194,7 @@ http://api.maintrack.com/defects?id=000000002
 	"emplid": "0000003",
 	"defect_date": "2021-02-18",
 	"resolved": false,
-	"description": "altitude and airspeed gauges broken"
+	"defect_description": "altitude and airspeed gauges broken"
 }
 ```
 
@@ -210,7 +210,7 @@ http://api.maintrack.com/defects?id=000000002
 	"emplid": "0000003",
 	"defect_date": "2021-02-18",
 	"resolved": true,
-	"description": "altitude and airspeed gauges broken"
+	"defect_description": "altitude and airspeed gauges broken"
 }
 ```
 
@@ -240,6 +240,6 @@ http://api.maintrack.com/defects?id=000000002
 	"emplid": "0000003",
 	"defect_date": "2021-02-18",
 	"resolved": true,
-	"description": "altitude and airspeed gauges broken"
+	"defect_description": "altitude and airspeed gauges broken"
 }
 ```

@@ -25,15 +25,15 @@ http://api.maintrack.com/defects?emplid=0000001
 ```
 [
 	{
-		"id": "000000000",			// id for the individual defect
-		"sta": "SFO"				// station (airport) symbol
-		"ac": "855VA",				// aircraft tail number
-		"ata2": "50",				// general id of aircraft area effected
-		"ata4": "5011",				// specific id of aircraft component effected
-		"emplid": "0000001",			// id of employee who submitted this defect
-		"defect_date": "2021-02-02",		// date this defect was submitted
-		"resolved": true,			// boolean to indicate defect resolved or not
-		"description": "intake valve…"		// user description of defect
+		"id": "000000000",		
+		"sta": "SFO"			
+		"ac": "855VA",			
+		"ata2": "50",			
+		"ata4": "5011",			
+		"emplid": "0000001",		
+		"defect_date": "2021-02-02",	
+		"resolved": true,		
+		"description": "intake valve…"
 	},
 	...
 ]

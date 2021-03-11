@@ -4,7 +4,7 @@
 ## Tables
 <table>
   <tr>
-    <th colspan="3">Employee</th>
+    <td colspan="3"><h3>Employee</h3></td>
   <tr>
   <tr>
     <th>Attribute</th>
@@ -37,7 +37,7 @@
     <td>this employee's last name</td>
   </tr>
   <tr>
-    <th colspan="3">Permission</th>
+    <td colspan="3"><h3>Permission</h3></td>
   <tr>
   <tr>
     <th>Attribute</th>
@@ -55,7 +55,7 @@
     <td>human-readable description of this permission</td>
   </tr>
   <tr>
-    <th colspan="3">Defect</th>
+    <td colspan="3"><h3>Defect</h3></td>
   <tr>
   <tr>
     <th>Attribute</th>
@@ -93,7 +93,7 @@
     <td>long description of the resolution to this defect</td>
   </tr>
   <tr>
-    <th colspan="3">Ata Chapter</th>
+    <td colspan="3"><h3>Ata Chapter</h3></td>
   <tr>
   <tr>
     <th>Attribute</th>
@@ -111,7 +111,7 @@
     <td>brief description of this general aircraft area class</td>
   </tr>
   <tr>
-    <th colspan="3">Ata Subchapter</th>
+    <td colspan="3"><h3>Ata Subchapter</h3></td>
   <tr>
   <tr>
     <th>Attribute</th>
@@ -129,7 +129,7 @@
     <td>brief description of this specific aircraft component class</td>
   </tr>
   <tr>
-    <th colspan="3">Station</th>
+    <td colspan="3"><h3>Station<h3></td>
   <tr>
   <tr>
     <th>Attribute</th>
@@ -147,7 +147,7 @@
     <td>a long-form description of this airport</td>
   </tr>
   <tr>
-    <th colspan="3">Aircraft</th>
+    <td colspan="3"><h3>Aircraft</h3></td>
   <tr>
   <tr>
     <th>Attribute</th>

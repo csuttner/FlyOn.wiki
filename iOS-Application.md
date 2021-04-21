@@ -1,4 +1,4 @@
-Both Analyst and Technician roles utilize variants of the following views:
+Both Pilot and Technician roles utilize variants of the following views:
 - A login view to either log in or sign up to the app
 - A defect table view to review defects en-masse
 - A detail view to perform role-specific operations on an individual record

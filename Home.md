@@ -9,3 +9,7 @@ MainTrack is an application designed to streamline the aircraft maintenance proc
 The MainTrack application has two main roles and associated permissions:
 - **Technician:** can CREATE, READ, and UPDATE defect records, and by default is presented with defects attached to aircraft at their current station
 - **Pilot:** can READ all defect records, and by default is presented with the recent defects associated with the aircraft they are flying
+
+## User Scenarios:
+
+## Product Backlog:

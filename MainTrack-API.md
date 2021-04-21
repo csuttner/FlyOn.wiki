@@ -127,7 +127,7 @@ http://api.maintrack.com/defects?id=000000002
 }
 ```
 
-## Analyst Role Methods
+## Pilot Role Methods
 
 ### getAllDefects()
 

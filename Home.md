@@ -2,7 +2,7 @@
 
 The current standard for defect recording in the airline industry involves storing aircraft defects in a physical logbook. While this data is later transcribed to an electronic record, on-site review of these items by either pilots or technicians must be done manually. This cumbersome and time-intensive procedure discourages meaningful analysis. 
 
-MainTrack is an application designed to streamline the aircraft maintenance process by replacing this current pen-and-paper method for defect recording with an iPad version. The app provides at-a-glance assessment capability and intuitive investigative ability regarding aircraft health.
+MainTrack is an application designed to streamline the aircraft maintenance process by replacing this current pen-and-paper method for defect recording with a mobile version. The app provides at-a-glance assessment capability and intuitive investigative ability regarding aircraft health.
 
 ## Roles:
 

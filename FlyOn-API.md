@@ -1,4 +1,4 @@
-The MainTrack API is designed to handle all interactions the mobile application and the web server for all user roles.
+The FlyOn API is designed to handle all interactions the mobile application and the web server for all user roles.
 
 ## Security Controls
 
@@ -14,11 +14,11 @@ emplid – the id representing the employee currently logged in
 
 **API call:**
 
-GET http://api.maintrack.com/defects?emplid={emplid}
+GET http://api.flyonapp.com/defects?emplid={emplid}
 
 **Example of API call:**
 
-http://api.maintrack.com/defects?emplid=0000001
+http://api.flyonapp.com/defects?emplid=0000001
 
 **API response:**
 
@@ -44,11 +44,11 @@ http://api.maintrack.com/defects?emplid=0000001
 
 **API call:**
 
-POST http://api.maintrack.com/defects
+POST http://api.flyonapp.com/defects
 
 **Examples of API calls:**
 
-http://api.maintrack.com/defects
+http://api.flyonapp.com/defects
 
 **Request body:**
 
@@ -89,11 +89,11 @@ id - id for specific defect record to be updated
 
 **API call:**
 
-PUT http://api.maintrack.com/defects?id={id}
+PUT http://api.flyonapp.com/defects?id={id}
 
 **Examples of API calls:**
 
-http://api.maintrack.com/defects?id=000000002
+http://api.flyonapp.com/defects?id=000000002
 
 **Request body:**
 
@@ -133,11 +133,11 @@ http://api.maintrack.com/defects?id=000000002
 
 **API call:**
 
-GET http://api.maintrack.com/defects
+GET http://api.flyonapp.com/defects
 
 **Example of API call:**
 
-http://api.maintrack.com/defects
+http://api.flyonapp.com/defects
 
 **API response:**
 
@@ -176,11 +176,11 @@ id - id for specific defect record to be updated
 
 **API call:**
 
-PUT http://api.maintrack.com/defects?id={id}
+PUT http://api.flyonapp.com/defects?id={id}
 
 **Examples of API calls:**
 
-http://api.maintrack.com/defects?id=000000002
+http://api.flyonapp.com/defects?id=000000002
 
 **Request body:**
 
@@ -222,11 +222,11 @@ id - id for specific defect record to be deleted
 
 **API call:**
 
-DELETE http://api.maintrack.com/defects?id={id}
+DELETE http://api.flyonapp.com/defects?id={id}
 
 **Examples of API calls:**
 
-http://api.maintrack.com/defects?id=000000002
+http://api.flyonapp.com/defects?id=000000002
 
 **API response:**
 
